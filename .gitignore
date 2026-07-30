@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data / model caches (regenerated on demand)
+data/
+.cache/
+*.faiss
+*.npy
+
+# Results are committed selectively; ignore scratch
+results/scratch/
+
+# Logs / scratch
+*.log
+
+# Local tooling / editor config (not part of the project)
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

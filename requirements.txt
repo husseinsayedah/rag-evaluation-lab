@@ -1,0 +1,17 @@
+# --- Core ML / retrieval ---
+sentence-transformers>=3.0.0   # dense embeddings (pulls in torch + transformers)
+transformers>=4.44.0           # local LLM (flan-t5) for answer generation
+rank-bm25>=0.2.2               # classic keyword retrieval (BM25)
+datasets>=2.20.0              # loads the rag-mini-wikipedia corpus + Q&A
+
+# --- Numerics / data ---
+numpy>=1.26,<3
+scikit-learn>=1.4              # cosine similarity, metrics helpers
+pandas>=2.0                    # results tables
+
+# --- Viz + UI ---
+matplotlib>=3.8               # benchmark charts
+streamlit>=1.30               # clickable demo
+
+# --- Utilities ---
+tqdm>=4.66                    # progress bars
